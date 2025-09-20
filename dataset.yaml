@@ -1,0 +1,17 @@
+path: ./dataset
+
+train: images/train
+val: images/val
+
+nc: 10
+names:
+  - rice
+  - noodles
+  - bread
+  - egg
+  - tofu
+  - fried_chicken
+  - beef_stewz
+  - fried_fish
+  - vegetables
+  - soup
